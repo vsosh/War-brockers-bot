@@ -1,0 +1,22 @@
+# Virtual environments, generated maps and runtime reports
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/exp/
+/pipeline/out/
+
+# Local config, browser state and credentials
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.har
+*.partial
+.config/
+.state/
+profile/
+speed-guest/
+storage_state.json
